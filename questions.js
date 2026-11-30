@@ -895,7 +895,7 @@ window.THEOLOGY_DATA = {
       question: "Match each Tudor ruler or religious outcome in 16th-century England to its description in the reviewer:",
       pairs: [
         { left: "Henry VIII", right: "Dissolution of Monasteries; declared himself supreme governor via Act of Supremacy" },
-        { left: "Queen Mary (Mary I)", right: "Daughter of Henry VIII & Catherine of Aragon (half-sister of Edward VI); reverted England under Papal Authority and persecuted Protestants" },
+        { left: "Queen Mary (Mary I)", right: "Sister of Edward VI and daughter of Henry VIII; reverted England under Papal Authority and killed Protestants" },
         { left: "Queen Elizabeth I", right: "Golden Age of England (Shakespeare, scientific boom); permanently declared England Protestant" }
       ],
       explanation: "Page 15 contrasts Henry VIII (Act of Supremacy, Dissolution of Monasteries), Queen Mary (reverted England under Papal Authority, killed Protestants), and Queen Elizabeth I (Golden Age, Shakespeare, permanently declared England a Protestant country).",
@@ -1240,6 +1240,75 @@ window.THEOLOGY_DATA = {
       correctAnswer: 0,
       explanation: "Page 21–22 records: 1964 (Paul VI & Athenagoras I lift 1054 excommunications), 1968 (Humanae Vitae), 1978 (Year of the three popes), Nov 9, 1989 (Fall of Berlin Wall / Fall of Communism), 2000 (Great Jubilee Year / purification of memory), 2005 (Benedict XVI elected, resigned 2013), 2013 (Francis), and Leo XIV.",
       tags: ["Humanae Vitae", "1978", "Great Jubilee Year", "purification of memory", "Berlin Wall", "Leo XIV"]
+    },
+
+    // =========================================================================
+    // NEW: ADDITIONS FROM UPDATED REVIEWER (v2)
+    // =========================================================================
+    {
+      id: "VI-12",
+      section: "VI",
+      type: "tf",
+      difficulty: "hard",
+      question: "True or False (with correction): Martin Luther's primary intention in posting the 95 Theses was to permanently divide the Church and found a new religion.",
+      isTrue: false,
+      correctionOptions: [
+        "Luther did NOT intend to divide the Church but to reform it from within; it was his followers who exaggerated his claims and formed separate Protestant groups.",
+        "Luther intended to found the Anglican Church by marrying Anne Boleyn.",
+        "Luther posted the 95 Theses to support the sale of indulgences for St. Peter's."
+      ],
+      correctCorrection: 0,
+      explanation: "The reviewer (p. 15) explicitly states: 'Luther did not intend to divide the Church but to reform it.' Protestant denominations (Zwingli's Reformed, Calvin's Presbyterian) arose when his followers went further than he intended.",
+      tags: ["Martin Luther", "reform not divide", "Zwingli", "Calvin", "Reformed", "Presbyterian"]
+    },
+    {
+      id: "VI-13",
+      section: "VI",
+      type: "mcq",
+      difficulty: "hard",
+      question: "What was the theological foundation of The Reduccion, and why did it end?",
+      options: [
+        "It was based on the conviction that saving souls requires everyone to become members of the Church; it was cut short when Spain ceded some territories to Portugal.",
+        "It was a Franciscan mission in Africa aimed at abolishing the Inquisition; it ended after Trent.",
+        "It was a Dominican crusade in France that ended when Martin V was elected in 1417.",
+        "It was a Spanish colonial tax system that ended when the Philippines became independent."
+      ],
+      correctAnswer: 0,
+      explanation: "Pages 17–18: The Reduccion (Jesuit settlements in Brazil, Uruguay, Paraguay, Argentina) was grounded in the idea that saving souls requires Church membership. Very successful economically, it was cut short when Spain ceded some territories to Portugal.",
+      tags: ["Reduccion", "Jesuits", "save souls", "members of the Church", "Spain ceded territories to Portugal"]
+    },
+    {
+      id: "VII-14",
+      section: "VII",
+      type: "multi",
+      difficulty: "hard",
+      question: "Which were direct results of the French Revolution listed in the reviewer? (Select all that apply)",
+      options: [
+        "National Constituent Assembly placed the Church under civil control via the Civil Constitution of the Clergy",
+        "Reign of Terror by the Jacobins under Maximilien Robespierre",
+        "Abolition of Monarchies; people elect their leaders; birth of Republics and Democracies",
+        "Enlightenment philosophies and political ideologies became more popular",
+        "Lateran Treaty was signed, making Vatican City independent"
+      ],
+      correctAnswer: [0, 1, 2, 3],
+      explanation: "Pages 18–19: National Constituent Assembly + Civil Constitution of the Clergy, Reign of Terror (Robespierre), Abolition of Monarchies / birth of Republics and Democracies, and the spread of Enlightenment ideologies are all listed results. The Lateran Treaty (1929) belongs to Pius XI's era, not the Revolution.",
+      tags: ["National Constituent Assembly", "Civil Constitution of the Clergy", "Reign of Terror", "Jacobins", "Abolition of Monarchies", "Republics", "Democracies", "Enlightenment"]
+    },
+    {
+      id: "VII-15",
+      section: "VII",
+      type: "mcq",
+      difficulty: "hard",
+      question: "What did the Lateran Treaty (Feb 11, 1929) specifically resolve regarding Church and Italian state territory?",
+      options: [
+        "Italy returned contested territories (the former Papal States) and left Vatican City as an independent sovereign state — the smallest country in the world — under Pius XI.",
+        "It permanently transferred the papal seat from Rome to Avignon.",
+        "It was an agreement between Spain and the Holy See to evangelise the Philippines.",
+        "It abolished all papal temporal authority and merged the Church into the Italian state."
+      ],
+      correctAnswer: 0,
+      explanation: "Pages 20: The Lateran Treaty resolved the 'Roman Question' — Italy returned the contested territories (the reviewer notes 'Kinuha charlemagne and naiwan vatican city') and Vatican City became an independent state, the smallest in the world, under Pius XI.",
+      tags: ["Lateran Treaty", "February 11, 1929", "Pius XI", "Vatican City", "smallest country", "Roman Question"]
     },
 
     // =========================================================================
