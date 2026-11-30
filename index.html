@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theology 3 — Church History &amp; Social Teachings Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-crest" aria-hidden="true">✝</span>
+        <div>
+          <h1>Theology 3 Mastery</h1>
+          <p class="brand-sub">Church History &amp; Social Teachings (Sections II–VII)</p>
+        </div>
+      </div>
+
+      <nav class="topbar-actions" aria-label="Primary navigation">
+        <button id="nav-quiz-btn" class="nav-pill active" type="button">Quiz Mode</button>
+        <button id="nav-builder-btn" class="nav-pill" type="button">Timeline &amp; Hierarchy Builder</button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle light/dark mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== STAGE 2: HOME / SETUP SCREEN ==================== -->
+    <section id="view-home" class="view active">
+      <div class="hero-card">
+        <h2>Professor's Practice Exam</h2>
+        <p>
+          Covers <strong>Section II (Early Church &amp; Roman Era)</strong> through
+          <strong>Section VII (Modern Era)</strong> and the <strong>Closing Summary</strong>.
+          Every term, council, pope, emperor, date, and cause-and-effect chain from your reviewer is tested.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="section-header-row">
+          <h3>1. Select Sections</h3>
+          <div class="btn-group-sm">
+            <button id="select-all-btn" class="btn btn-ghost" type="button">Select All</button>
+            <button id="select-none-btn" class="btn btn-ghost" type="button">Clear</button>
+          </div>
+        </div>
+        <div id="section-list" class="section-grid"></div>
+      </div>
+
+      <div class="card options-grid">
+        <div class="option-block">
+          <label for="question-count" class="option-label">2. Question Count</label>
+          <select id="question-count" class="select-input">
+            <option value="all">All Available Questions</option>
+            <option value="10">10 Questions (Quick Drill)</option>
+            <option value="20">20 Questions (Standard)</option>
+            <option value="35">35 Questions (Deep Review)</option>
+            <option value="50">50 Questions (Full Mock Exam)</option>
+          </select>
+          <p id="available-count-note" class="muted-note"></p>
+        </div>
+
+        <div class="option-block">
+          <span class="option-label">3. Quiz Settings</span>
+          <label class="toggle-row">
+            <input type="checkbox" id="shuffle-toggle" checked />
+            <span>Shuffle questions &amp; multiple-choice options</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" id="instant-feedback-toggle" checked />
+            <span>Instant feedback &amp; explanation after each question</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="start-bar">
+        <button id="start-quiz-btn" class="btn btn-primary btn-lg" type="button">Start Practice Exam</button>
+      </div>
+    </section>
+
+    <!-- ==================== STAGE 2: ACTIVE QUIZ VIEW ==================== -->
+    <section id="view-quiz" class="view" hidden>
+      <div class="quiz-hud card">
+        <div class="hud-top">
+          <span id="hud-progress-text" class="badge">Question 1 of 10</span>
+          <span id="hud-section-badge" class="badge badge-accent">Section II</span>
+          <span id="hud-type-badge" class="badge badge-outline">Multiple Choice</span>
+          <span id="hud-score" class="hud-score">Score: 0 / 0</span>
+        </div>
+        <div class="progress-track" aria-label="Quiz progress">
+          <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <article class="card question-card">
+        <h2 id="question-text" class="question-title"></h2>
+        <div id="question-body" class="question-body"></div>
+
+        <div id="feedback-box" class="feedback-box" hidden>
+          <div id="feedback-status" class="feedback-status"></div>
+          <p id="feedback-explanation" class="feedback-explanation"></p>
+        </div>
+
+        <div class="question-actions">
+          <button id="quit-quiz-btn" class="btn btn-ghost" type="button">Exit to Home</button>
+          <div class="action-right">
+            <button id="submit-answer-btn" class="btn btn-primary" type="button">Submit Answer</button>
+            <button id="next-question-btn" class="btn btn-primary" type="button" hidden>Next Question →</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== STAGE 2: RESULTS & REVIEW VIEW ==================== -->
+    <section id="view-results" class="view" hidden>
+      <div class="card results-hero">
+        <h2>Exam Results</h2>
+        <div class="score-circle">
+          <span id="final-score-pct">0%</span>
+          <small id="final-score-raw">0 / 0</small>
+        </div>
+        <p id="final-verdict" class="verdict-text"></p>
+        <div class="results-actions">
+          <button id="retry-missed-btn" class="btn btn-primary" type="button" hidden>Retry Missed Only</button>
+          <button id="retake-all-btn" class="btn btn-secondary" type="button">New Quiz Setup</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Performance by Section</h3>
+        <div id="section-breakdown" class="breakdown-list"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-header-row">
+          <h3>Question Review</h3>
+          <label class="toggle-row">
+            <input type="checkbox" id="filter-missed-only" checked />
+            <span>Show missed questions only</span>
+          </label>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== STAGE 3: DRAG-AND-DROP BUILDER VIEW ==================== -->
+    <section id="view-builder" class="view" hidden>
+      <div class="card">
+        <div class="builder-header">
+          <div>
+            <h2>Chronological Timeline &amp; Hierarchy Builder</h2>
+            <p class="muted-note">
+              Drag cards into the correct order (or use ↑ / ↓ buttons on mobile/keyboard), then click <strong>Check Arrangement</strong>.
+            </p>
+          </div>
+          <div class="subtab-bar">
+            <button id="tab-timeline-btn" class="nav-pill active" type="button">Timeline Builder</button>
+            <button id="tab-hierarchy-btn" class="nav-pill" type="button">Hierarchy Builder</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline Sub-mode -->
+      <div id="builder-timeline-pane">
+        <div class="card builder-controls">
+          <div class="control-group">
+            <label for="era-filter" class="option-label">Filter by Era:</label>
+            <select id="era-filter" class="select-input">
+              <option value="ALL">All Eras (Full Reviewer — 45 Events)</option>
+              <option value="II">II. Early Church &amp; Roman Era</option>
+              <option value="III">III. Early Contributions &amp; Monasticism</option>
+              <option value="IV">IV. The Medieval Ages</option>
+              <option value="V">V. High Middle Ages</option>
+              <option value="VI">VI. Reformation, Counter-Reformation &amp; 16th c.</option>
+              <option value="VII">VII. The Modern Era &amp; Contemporary Times</option>
+            </select>
+          </div>
+          <div class="btn-group-sm">
+            <button id="shuffle-timeline-btn" class="btn btn-ghost" type="button">Reshuffle Cards</button>
+            <button id="check-timeline-btn" class="btn btn-primary" type="button">Check Arrangement</button>
+          </div>
+        </div>
+
+        <div id="timeline-result-banner" class="feedback-box" hidden></div>
+        <div id="timeline-list" class="dnd-list" aria-label="Timeline cards"></div>
+      </div>
+
+      <!-- Hierarchy Sub-mode -->
+      <div id="builder-hierarchy-pane" hidden>
+        <div class="card builder-controls">
+          <div class="control-group">
+            <label for="hierarchy-select" class="option-label">Choose Structure / Hierarchy:</label>
+            <select id="hierarchy-select" class="select-input"></select>
+          </div>
+          <div class="btn-group-sm">
+            <button id="shuffle-hierarchy-btn" class="btn btn-ghost" type="button">Reshuffle</button>
+            <button id="check-hierarchy-btn" class="btn btn-primary" type="button">Check Hierarchy</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <p id="hierarchy-desc" class="muted-note"></p>
+          <div id="hierarchy-result-banner" class="feedback-box" hidden></div>
+          <div id="hierarchy-list" class="dnd-list" aria-label="Hierarchy levels"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Theology 3 Reviewer Practice App · Built strictly from class reviewer (pp. 3–21)</p>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
