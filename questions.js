@@ -295,17 +295,49 @@ window.THEOLOGY_DATA = {
         "Fire in Rome under Nero (64 AD)",
         "Destruction of the Temple in Jerusalem (70 AD)",
         "Edict of Milan under Constantine (313 AD)",
-        "Christianity made state religion by Theodosius (380 AD)"
+        "Edict of Thessalonica under Theodosius (380 AD)"
       ],
       correctAnswer: [
         "First Pentecost at the Cenacle (May 15, 33 AD)",
         "Fire in Rome under Nero (64 AD)",
         "Destruction of the Temple in Jerusalem (70 AD)",
         "Edict of Milan under Constantine (313 AD)",
-        "Christianity made state religion by Theodosius (380 AD)"
+        "Edict of Thessalonica under Theodosius (380 AD)"
       ],
-      explanation: "Pentecost (33 AD) begins the Church -> Nero's persecution/Fire in Rome (64 AD) -> Destruction of the Jerusalem Temple (70 AD) -> Edict of Milan ending persecution (313 AD) -> Theodosius's decree making Christianity the state religion (380 AD).",
-      tags: ["Pentecost", "Nero", "70 AD", "Edict of Milan", "Theodosius"]
+      explanation: "Pentecost (33 AD) begins the Church -> Nero's persecution/Fire in Rome (64 AD) -> Destruction of the Jerusalem Temple (70 AD) -> Edict of Milan ending persecution (313 AD) -> Edict of Thessalonica making Christianity the state religion (380 AD).",
+      tags: ["Pentecost", "Nero", "70 AD", "Edict of Milan", "Edict of Thessalonica", "Theodosius"]
+    },
+    {
+      id: "II-16",
+      section: "II",
+      type: "mcq",
+      difficulty: "hard",
+      question: "Both Judaism and Christianity are monotheistic, yet preaching Jesus as God caused tension in Jerusalem. How does the reviewer explain this theological difference?",
+      options: [
+        "Christians consider Jesus to be God based on the Incarnation (God taking human form in Jesus) and the Trinity (one God in three co-equal persons: Father, Son, and Holy Spirit), so both faiths define God's oneness differently.",
+        "Christians rejected monotheism entirely in favor of Roman polytheism.",
+        "Judaism accepted the Trinity but rejected the Incarnation.",
+        "The Council of Jerusalem declared that Jesus was only a Roman prophet."
+      ],
+      correctAnswer: 0,
+      explanation: "Page 5 explains that while both Judaism and Christianity are monotheistic, they define God's oneness differently: Christians confess Jesus as God through the Incarnation (God taking human form in Jesus) and the Trinity (one God in three co-equal persons: Father, Son, and Holy Spirit).",
+      tags: ["Monotheism", "Incarnation", "Trinity"]
+    },
+    {
+      id: "II-17",
+      section: "II",
+      type: "multi",
+      difficulty: "hard",
+      question: "What were the three goals of Emperor Theodosius's Edict of Thessalonica (380 CE), which made Christianity the state religion of the Roman Empire? (Select all that apply)",
+      options: [
+        "To unify the empire under a single orthodox faith",
+        "To settle theological disputes",
+        "To strengthen imperial authority",
+        "To abolish the office of Bishop in Rome and Constantinople"
+      ],
+      correctAnswer: [0, 1, 2],
+      explanation: "Page 7 states that the Edict of Thessalonica (380 CE) aimed to unify the empire under a single orthodox faith, settle theological disputes, and strengthen imperial authority. It elevated rather than abolished bishops (Lateran Basilica became the seat of the Bishop of Rome).",
+      tags: ["Edict of Thessalonica", "380 CE", "Theodosius", "orthodox faith"]
     },
 
     // =========================================================================
@@ -369,6 +401,22 @@ window.THEOLOGY_DATA = {
       ],
       explanation: "Monasticism exists to preserve both the spirit of Christianity and the ancient wisdom of civilization (pp. 7–8). St. Anthony of Egypt founded it in 285 AD; St. Benedict (twin of St. Scholastica) built Monte Cassino and wrote the rule 'Ora et Labora'.",
       tags: ["Monasticism", "Fuga Mundi", "St. Anthony of Egypt", "285", "St. Benedict", "St. Scholastica", "Monte Cassino", "Ora et Labora"]
+    },
+    {
+      id: "III-05",
+      section: "III",
+      type: "mcq",
+      difficulty: "hard",
+      question: "How does the reviewer contrast 'a life of prayer and community' with 'Fuga Mundi' in Monasticism?",
+      options: [
+        "Prayer and community centers on encountering God through shared daily living and active service, whereas Fuga Mundi ('flight from the world') emphasizes withdrawing from worldly distractions and secular logic to seek God in solitude.",
+        "Prayer and community rejects all liturgy, whereas Fuga Mundi requires becoming a feudal landlord.",
+        "Fuga Mundi means preaching in urban universities, whereas prayer and community means military crusading.",
+        "Both terms refer exclusively to the Second Vatican Council's theme of Aggiornamento."
+      ],
+      correctAnswer: 0,
+      explanation: "Page 8 contrasts the two emphases: shared daily living and active service (prayer and community) versus withdrawing from worldly distractions and secular logic to seek God in solitude (Fuga Mundi, 'flight from the world').",
+      tags: ["Fuga Mundi", "prayer and community", "Monasticism"]
     },
 
     // =========================================================================
@@ -462,16 +510,16 @@ window.THEOLOGY_DATA = {
       section: "IV",
       type: "mcq",
       difficulty: "hard",
-      question: "How did the 'Donation of Pepin' (751 AD) shape the political power of the Papacy?",
+      question: "What military and political context led to the 'Donation of Pepin' (751 AD), and what did it establish?",
       options: [
-        "Pepin the Short, anointed King by Pope Zachary, donated almost all of central Italy to the Pope, which eventually became the Papal States.",
-        "Pepin donated the Byzantine Empire to Pope Gregory VII.",
+        "After campaigning against Lombard king Aistulf to protect Rome, Pepin the Short (anointed King by Pope Zachary) granted central Italian lands to the papacy, forming the legal foundation for the Papal States.",
+        "Pepin defeated Saladin at Jerusalem and donated the Byzantine Empire to Pope Gregory VII.",
         "Pepin abolished the Papal States and placed the Pope under the French National Assembly.",
         "Pepin divided the New World between Spain and Portugal."
       ],
       correctAnswer: 0,
-      explanation: "Pepin the Short (reigned 751 AD) was anointed by Pope Zachary and gave the Donation of Pepin—lands in central Italy that became the Papal States (p. 9). Charlemagne later enlarged this donation.",
-      tags: ["Pepin the Short", "751 AD", "Pope Zachary", "Donation of Pepin", "Papal States"]
+      explanation: "Page 9 explains that Pepin the Short (reigned 751 AD, anointed by Pope Zachary) campaigned against Lombard king Aistulf to protect Rome and granted central Italian lands to the papacy—the Donation of Pepin—forming the legal foundation for the Papal States.",
+      tags: ["Pepin the Short", "751 AD", "Pope Zachary", "Lombard king Aistulf", "Donation of Pepin", "Papal States"]
     },
     {
       id: "IV-07",
@@ -603,6 +651,46 @@ window.THEOLOGY_DATA = {
       ],
       explanation: "751 (Pepin) -> 800 (Charlemagne) -> 909 (Cluny) -> 962 (Otto the Great) -> 1054 (Great Schism) -> 1073 (Gregorian Reform).",
       tags: ["751 AD", "800 AD", "909 AD", "962 AD", "1054", "1073"]
+    },
+    {
+      id: "IV-15",
+      section: "IV",
+      type: "fill",
+      difficulty: "hard",
+      question: "In 732 AD, Charles Martel halted a major Muslim raiding force and helped the West at the ________ (also called the Battle of Poitiers).",
+      correctAnswer: ["Battle of Tours", "battle of tours"],
+      explanation: "Page 9 specifies that Charles Martel subjugated the Muslims and halted a major Muslim raiding force at the Battle of Tours (also called the Battle of Poitiers) in 732.",
+      tags: ["Charles Martel", "Battle of Tours", "Battle of Poitiers", "732"]
+    },
+    {
+      id: "IV-16",
+      section: "IV",
+      type: "match",
+      difficulty: "hard",
+      question: "Match each Medieval Reform / Mendicant order to its specific charism and focus expanded in the reviewer (p. 11):",
+      pairs: [
+        { left: "Cistercians (St. Bernard of Clairvaux)", right: "Small group of monks seeking a stricter, simpler return to the Rule of Saint Benedict" },
+        { left: "Franciscans (Order of Friars Minor, 1209)", right: "Radical poverty, humility, care for creation, and service to the poor" },
+        { left: "Dominicans (Order of Preachers, 1216)", right: "Preaching, theological study, teaching, and defending Church doctrine" }
+      ],
+      explanation: "Page 11 distinguishes the Second Reform movements: Cistercians sought a stricter/simpler Rule of St. Benedict; Franciscans lived radical poverty, humility, care for creation, and service to the poor; Dominicans focused on preaching, theological study, teaching, and defending doctrine.",
+      tags: ["Cistercian", "Franciscans", "Dominicans"]
+    },
+    {
+      id: "IV-17",
+      section: "IV",
+      type: "mcq",
+      difficulty: "hard",
+      question: "Why did the 'Filioque' become such a bitter doctrinal flashpoint in the Great Schism of 1054?",
+      options: [
+        "Western churches unilaterally added the Latin word 'filioque' ('and the Son') to the shared Nicene Creed to describe how the Holy Spirit works, without consulting the East—which the East viewed as rewriting a shared contract behind their back.",
+        "The East added 'filioque' to deny the divinity of Christ.",
+        "Filioque was a papal tax imposed on Eastern monasteries by Pope Gregory VII.",
+        "Filioque was a decree banning clerical celibacy in Rome."
+      ],
+      correctAnswer: 0,
+      explanation: "Page 11 explains that early Christians agreed on the Nicene Creed; centuries later, Western churches added 'filioque' ('and the Son') without asking the East, which the East saw as unilaterally altering a shared doctrinal agreement.",
+      tags: ["Filioque", "Nicene Creed", "Great Schism of 1054"]
     },
 
     // =========================================================================
@@ -736,6 +824,22 @@ window.THEOLOGY_DATA = {
       correctAnswer: [0, 1],
       explanation: "Da Vinci, Raphael, Michelangelo, and Bernini are listed under Humanities (p. 13); Beethoven, Mozart, Salieri, and Bach under Music (p. 14). Option C lists Theology/Philosophy names, and D lists Third Crusade leaders.",
       tags: ["Leonardo Da Vinci", "Raphael Santi", "Michelangelo Buonarroti", "Gian Lorenzo Bernini", "Beethoven", "Mozart", "Salieri", "Bach", "Albert the Great", "Anselm of Canterbury", "Bonaventure", "Dons Scotus", "Boethius", "Peter Abelard", "Hugh of St. Victor", "Henry of Ghent", "Peter Lombard"]
+    },
+    {
+      id: "V-09",
+      section: "V",
+      type: "mcq",
+      difficulty: "hard",
+      question: "How did the School of Salamanca (under 'The Church and Economics') balance market theory with Christian moral limits?",
+      options: [
+        "It laid theological foundations for Capitalism—introducing Just Price, Interest Rates, trade commerce, scarcity, and supply-and-demand—while banning usury.",
+        "It banned all private property and outlawed international trade.",
+        "It promoted usury and rejected the concept of a Just Price.",
+        "It was founded by Martin Luther in Wittenberg to fund St. Peter's Basilica."
+      ],
+      correctAnswer: 0,
+      explanation: "Pages 14–15 credit the School of Salamanca with laying the theological foundations of Capitalism (Just Price, Interest Rates, trade commerce, scarcity, supply-and-demand) while explicitly banning usury (exploitative lending).",
+      tags: ["School of Salamanca", "Capitalism", "Just Price", "Interest Rates", "usury", "supply-and-demand"]
     },
 
     // =========================================================================
@@ -903,6 +1007,22 @@ window.THEOLOGY_DATA = {
       ],
       explanation: "Page 18 highlights Gutenberg's printing press, astrolabes and planetariums, Fr. Nicolaus Steno (Father of Stratigraphy), Jesuit mathematicians & seismology ('Jesuit science'), and two landmark Philippine institutions: El Colegio de San Jose and El Seminario del Santissimo Rosaria (UST).",
       tags: ["Johannes Gutenberg", "Printing Press", "Astrolabs", "Fr. Nicolaus Steno", "Stratigraphy", "seismology", "El Colegio de San Jose", "El Seminario del Santissimo Rosaria", "UST"]
+    },
+    {
+      id: "VI-11",
+      section: "VI",
+      type: "mcq",
+      difficulty: "hard",
+      question: "Under the Treaty of Tordesillas (1494) and Pope Alexander VI's Bull Inter Caetera, how was the New World divided, and how did Spain later exercise its role in Asia?",
+      options: [
+        "West went to Spain and East to Portugal; Spain used the Patronato Real ('God, Gold, Glory') to manage Church appointments, trade, and evangelization in the East (seeking the spice islands).",
+        "West went to Portugal and East to Spain; Portugal abolished all missions in South America.",
+        "Both Spain and Portugal were barred from missionary work by the Council of Trent.",
+        "Spain ceded all of Mexico to England in exchange for the Philippines."
+      ],
+      correctAnswer: 0,
+      explanation: "Page 17–18 notes that Inter Caetera / Treaty of Tordesillas (1494) assigned West to Spain and East to Portugal, while Spain's Patronato Real ('God, Gold, Glory') empowered Spanish patrons to manage Church appointments, trade, and evangelization in the East.",
+      tags: ["Treaty of Tordesillas", "Inter Caetera", "Pope Alexander VI", "Patronato Real"]
     },
 
     // =========================================================================
@@ -1089,6 +1209,38 @@ window.THEOLOGY_DATA = {
       explanation: "1789 (Bastille Day) -> 1854 (Immaculate Conception) -> 1891 (Rerum Novarum) -> 1914 (WWI) -> 1929 (Lateran Treaty) -> 1962 (Vatican II).",
       tags: ["1789", "1854", "1891", "1914", "1929", "1962"]
     },
+    {
+      id: "VII-12",
+      section: "VII",
+      type: "multi",
+      difficulty: "hard",
+      question: "Which actions were taken by Pope Pius X in response to Modernism and Church governance? (Select all that apply)",
+      options: [
+        "Issued Lamentabili, condemning Modernist propositions on Revelation, Church, Sacraments, and Bible",
+        "Issued Pascendi (paired with the Oath against Modernism)",
+        "Led the re-codification of the Canon Law",
+        "Issued Humanae Vitae in 1968"
+      ],
+      correctAnswer: [0, 1, 2],
+      explanation: "Pages 20–21 list Pius X's anti-Modernist measures (Lamentabili, Pascendi / Oath of Modernism) and the re-codification of Canon Law. Humanae Vitae (1968) was issued by Pope Paul VI.",
+      tags: ["Pius X", "Lamentabili", "Pascendi", "Canon Law"]
+    },
+    {
+      id: "VII-13",
+      section: "VII",
+      type: "mcq",
+      difficulty: "hard",
+      question: "Which pairing of post-Vatican II events from pages 21–22 is completely accurate?",
+      options: [
+        "1968: Paul VI issues Humanae Vitae; 1978: Year of the three popes (Paul VI, John Paul I, John Paul II); 2000: Great Jubilee Year ('purification of memory' apology by John Paul II).",
+        "1968: John Paul II issues Rerum Novarum; 1978: Fall of the Berlin Wall; 2000: Vatican II opens.",
+        "1964: Benedict XVI lifts the 1054 excommunications; 2013: Pius XII defines the Assumption.",
+        "1989: Lateran Treaty signed; 2005: Francis elected first Jesuit pope."
+      ],
+      correctAnswer: 0,
+      explanation: "Page 21–22 records: 1964 (Paul VI & Athenagoras I lift 1054 excommunications), 1968 (Humanae Vitae), 1978 (Year of the three popes), Nov 9, 1989 (Fall of Berlin Wall / Fall of Communism), 2000 (Great Jubilee Year / purification of memory), 2005 (Benedict XVI elected, resigned 2013), 2013 (Francis), and Leo XIV.",
+      tags: ["Humanae Vitae", "1978", "Great Jubilee Year", "purification of memory", "Berlin Wall", "Leo XIV"]
+    },
 
     // =========================================================================
     // SUMMARY: SOCIAL TEACHINGS OF THE CHURCH (STC)
@@ -1208,7 +1360,7 @@ window.THEOLOGY_DATA = {
     { id: "t-II-5", era: "II", year: "c. 107–110 AD", order: 5, title: "Ignatius of Antioch: 'Catholic'", detail: "Called the Church 'Catholic' (universal); wrote 7 letters on the way to Rome." },
     { id: "t-II-6", era: "II", year: "284–305 AD", order: 6, title: "Diocletian Persecution", detail: "Most severe Roman persecution; scriptures destroyed, Christians expelled from army." },
     { id: "t-II-7", era: "II", year: "313 AD", order: 7, title: "Edict of Milan (Constantine)", detail: "Ended Roman persecution after Milvian Bridge ('In Hoc Signo Vinces')." },
-    { id: "t-II-8", era: "II", year: "380 AD", order: 8, title: "Theodosius: State Religion", detail: "Decreed Christianity as the official state religion of the Roman Empire." },
+    { id: "t-II-8", era: "II", year: "380 AD", order: 8, title: "Edict of Thessalonica (Theodosius)", detail: "Made Christianity the state religion to unify the empire, settle disputes, and strengthen imperial authority." },
 
     // Era III (Early Contributions & Monasticism)
     { id: "t-III-1", era: "III", year: "ca. 100 AD", order: 9, title: "Acceptance of Christianity", detail: "Aided by Pax Romana, spiritual unrest, and hospital refuge for outcasts/sick." },
@@ -1218,6 +1370,7 @@ window.THEOLOGY_DATA = {
 
     // Era IV (Medieval Ages)
     { id: "t-IV-1", era: "IV", year: "476 AD", order: 13, title: "Fall of Rome (Romulus Augustus)", detail: "Dark Ages & Barbarian Invasions; Church becomes refuge; East becomes Byzantine Empire." },
+    { id: "t-IV-1b", era: "IV", year: "732 AD", order: 13.5, title: "Battle of Tours / Poitiers (Charles Martel)", detail: "Halted a major Muslim raiding force and helped protect the West." },
     { id: "t-IV-2", era: "IV", year: "751 AD", order: 14, title: "Donation of Pepin", detail: "Pepin the Short anointed by Pope Zachary; central Italy becomes Papal States." },
     { id: "t-IV-3", era: "IV", year: "800 AD (Dec 25)", order: 15, title: "Charlemagne Crowned Emperor", detail: "First Holy Roman Emperor at St. Peter's; sparked Carolingian Renaissance." },
     { id: "t-IV-4", era: "IV", year: "909 AD", order: 16, title: "Monastery of Cluny Founded", detail: "Monastic Reform reviving St. Benedict's spirit free from political/bishop control." },
