@@ -1421,63 +1421,50 @@ window.THEOLOGY_DATA = {
   // DRAG-AND-DROP TIMELINE EVENTS (Per Era)
   // ===========================================================================
   timelineEvents: [
-    // Era II
-    { id: "t-II-1", era: "II", year: "33 AD (May 15)", order: 1, title: "First Pentecost at the Cenacle", detail: "Descent of the Holy Spirit 50 days after Resurrection; Birthday of the Church." },
-    { id: "t-II-2", era: "II", year: "ca. 49–50 AD", order: 2, title: "Council of Jerusalem", detail: "Circumcision not required for Gentiles; 4 moral/dietary laws retained." },
-    { id: "t-II-3", era: "II", year: "64 AD", order: 3, title: "Fire in Rome under Nero", detail: "First emperor to persecute the Church; blamed Christians for the fire." },
-    { id: "t-II-4", era: "II", year: "70 AD", order: 4, title: "Destruction of the Temple", detail: "Roman destruction of the Jerusalem Temple." },
-    { id: "t-II-5", era: "II", year: "c. 107–110 AD", order: 5, title: "Ignatius of Antioch: 'Catholic'", detail: "Called the Church 'Catholic' (universal); wrote 7 letters on the way to Rome." },
-    { id: "t-II-6", era: "II", year: "284–305 AD", order: 6, title: "Diocletian Persecution", detail: "Most severe Roman persecution; scriptures destroyed, Christians expelled from army." },
-    { id: "t-II-7", era: "II", year: "313 AD", order: 7, title: "Edict of Milan (Constantine)", detail: "Ended Roman persecution after Milvian Bridge ('In Hoc Signo Vinces')." },
-    { id: "t-II-8", era: "II", year: "380 AD", order: 8, title: "Edict of Thessalonica (Theodosius)", detail: "Made Christianity the state religion to unify the empire, settle disputes, and strengthen imperial authority." },
+    // ── Era II: Early Church & Roman Era ──────────────────────────────────────
+    { id: "t-II-1",  era: "II",  year: "33 AD",        order: 1,  title: "Pentecost — Birthday of the Church",         detail: "Descent of the Holy Spirit 50 days after the Resurrection at the Cenacle; the Church is born." },
+    { id: "t-II-2",  era: "II",  year: "c. 49 AD",     order: 2,  title: "Council of Jerusalem",                       detail: "First Church council: Gentiles need not be circumcised; 4 moral/dietary laws retained." },
+    { id: "t-II-3",  era: "II",  year: "64 AD",        order: 3,  title: "Nero Persecutes Christians",                 detail: "Blamed Christians for the Great Fire of Rome; first state persecution of the Church." },
+    { id: "t-II-4",  era: "II",  year: "284–305 AD",   order: 4,  title: "Diocletian Persecution",                    detail: "Most severe Roman persecution: scriptures burned, Christians expelled from the army." },
+    { id: "t-II-5",  era: "II",  year: "313 AD",       order: 5,  title: "Edict of Milan",                            detail: "Constantine ends persecution after the Milvian Bridge vision ('In Hoc Signo Vinces'); freedom of religion declared." },
+    { id: "t-II-6",  era: "II",  year: "380 AD",       order: 6,  title: "Edict of Thessalonica",                     detail: "Emperor Theodosius makes Christianity the official state religion of the Roman Empire." },
 
-    // Era III (Early Contributions & Monasticism)
-    { id: "t-III-1", era: "III", year: "ca. 100 AD", order: 9, title: "Acceptance of Christianity", detail: "Aided by Pax Romana, spiritual unrest, and hospital refuge for outcasts/sick." },
-    { id: "t-III-2", era: "III", year: "End of 2nd c.", order: 10, title: "Defined Hierarchy Established", detail: "Bishop (episkopos), priest, deacon to preserve unity and Eucharist." },
-    { id: "t-III-3", era: "III", year: "285 AD", order: 11, title: "St. Anthony of Egypt", detail: "Founded Christian Monasticism." },
-    { id: "t-III-4", era: "III", year: "6th c.", order: 12, title: "St. Benedict & Monte Cassino", detail: "Built Monte Cassino (with twin St. Scholastica); wrote Rule 'Ora et Labora'." },
+    // ── Era III: Early Contributions & Monasticism ────────────────────────────
+    { id: "t-III-1", era: "III", year: "End of 2nd c.", order: 7, title: "Three-fold Hierarchy Defined",              detail: "Bishop (episkopos), Priest (presbyter), and Deacon formally established to guard unity and the Eucharist." },
+    { id: "t-III-2", era: "III", year: "285 AD",        order: 8, title: "St. Anthony of Egypt — Monasticism",        detail: "St. Anthony founds Christian monasticism; life of prayer and asceticism in the desert." },
+    { id: "t-III-3", era: "III", year: "6th century",   order: 9, title: "St. Benedict's Rule — 'Ora et Labora'",     detail: "Benedict builds Monte Cassino and writes the Rule of St. Benedict: 'Pray and Work'; shapes Western monasticism." },
 
-    // Era IV (Medieval Ages)
-    { id: "t-IV-1", era: "IV", year: "476 AD", order: 13, title: "Fall of Rome (Romulus Augustus)", detail: "Dark Ages & Barbarian Invasions; Church becomes refuge; East becomes Byzantine Empire." },
-    { id: "t-IV-1b", era: "IV", year: "732 AD", order: 13.5, title: "Battle of Tours / Poitiers (Charles Martel)", detail: "Halted a major Muslim raiding force and helped protect the West." },
-    { id: "t-IV-2", era: "IV", year: "751 AD", order: 14, title: "Donation of Pepin", detail: "Pepin the Short anointed by Pope Zachary; central Italy becomes Papal States." },
-    { id: "t-IV-3", era: "IV", year: "800 AD (Dec 25)", order: 15, title: "Charlemagne Crowned Emperor", detail: "First Holy Roman Emperor at St. Peter's; sparked Carolingian Renaissance." },
-    { id: "t-IV-4", era: "IV", year: "909 AD", order: 16, title: "Monastery of Cluny Founded", detail: "Monastic Reform reviving St. Benedict's spirit free from political/bishop control." },
-    { id: "t-IV-5", era: "IV", year: "962 AD", order: 17, title: "Otto the Great Crowned", detail: "Crowned by Pope John XIII; consolidated empire using the Church." },
-    { id: "t-IV-6", era: "IV", year: "1054", order: 18, title: "The Great Schism", detail: "Final split between East (Michael I Cerularius) and West (Rome) over Filioque & primacy." },
-    { id: "t-IV-7", era: "IV", year: "1073", order: 19, title: "Gregorian Reform (Gregory VII)", detail: "Dictatus Papae, Canon Law, banned Lay Investiture & Simony, enforced Clerical Celibacy." },
+    // ── Era IV: Medieval Ages ─────────────────────────────────────────────────
+    { id: "t-IV-1",  era: "IV",  year: "476 AD",       order: 10, title: "Fall of Rome — Church Fills the Void",     detail: "Romulus Augustus deposed; barbarian invasions plunge Europe into the Dark Ages; the Church becomes the last institution holding society together." },
+    { id: "t-IV-2",  era: "IV",  year: "751 AD",       order: 11, title: "Donation of Pepin — Papal States Born",    detail: "Pepin the Short gives central Italy to Pope Zachary; foundation of the Papal States and temporal papal power." },
+    { id: "t-IV-3",  era: "IV",  year: "800 AD",       order: 12, title: "Charlemagne Crowned Holy Roman Emperor",   detail: "Pope Leo III crowns Charlemagne at St. Peter's on Christmas Day; launches the Carolingian Renaissance." },
+    { id: "t-IV-4",  era: "IV",  year: "1054",         order: 13, title: "Great Schism — East–West Split",           detail: "Michael I Cerularius (Constantinople) and Rome exchange excommunications over Filioque and papal primacy; Christianity permanently divided." },
+    { id: "t-IV-5",  era: "IV",  year: "1073",         order: 14, title: "Gregorian Reform",                         detail: "Pope Gregory VII issues Dictatus Papae; bans lay investiture and simony; enforces clerical celibacy; papacy asserts supremacy over emperors." },
 
-    // Era V (High Middle Ages)
-    { id: "t-V-1", era: "V", year: "1095–1099", order: 20, title: "First Crusade (Urban II)", detail: "Called by Urban II (1095); captured Antioch and Jerusalem (1099)." },
-    { id: "t-V-2", era: "V", year: "1147", order: 21, title: "Second Crusade (Eugene III)", detail: "Called by Pope Eugene III; ended in failure." },
-    { id: "t-V-3", era: "V", year: "1190", order: 22, title: "Third Crusade", detail: "Philip Augustus, Frederick Barbarossa, and Richard the Lion Heart vs. Saladin." },
-    { id: "t-V-4", era: "V", year: "1204", order: 23, title: "Fourth Crusade: Sack of Constantinople", detail: "Scandalous sack of Constantinople by the Crusaders." },
-    { id: "t-V-5", era: "V", year: "1209 & 1216", order: 24, title: "Mendicant Orders Founded", detail: "Franciscans (Francis of Assisi, 1209) & Dominicans (Dominic de Guzman, 1216)." },
-    { id: "t-V-6", era: "V", year: "1215", order: 25, title: "Magna Carta", detail: "Drafted by Stephen Langton for King John amid struggle with Innocent III." },
-    { id: "t-V-7", era: "V", year: "1305–1378", order: 26, title: "Avignon Papacy", detail: "Clement V stayed in France (1305) until Gregory XI returned to Rome (1378)." },
-    { id: "t-V-8", era: "V", year: "1378–1417", order: 27, title: "Great Western Schism -> Constance", detail: "Urban VI vs. Clement VII; Council of Pisa; Council of Constance elected Martin V (1417)." },
+    // ── Era V: High Middle Ages ───────────────────────────────────────────────
+    { id: "t-V-1",   era: "V",   year: "1095–1099",    order: 15, title: "First Crusade — Jerusalem Captured",       detail: "Pope Urban II calls the Crusade at Clermont; Crusaders capture Antioch and Jerusalem by 1099." },
+    { id: "t-V-2",   era: "V",   year: "1204",         order: 16, title: "Fourth Crusade — Sack of Constantinople",  detail: "Crusaders sack the Christian city of Constantinople, deepening the East–West wound and shocking Christendom." },
+    { id: "t-V-3",   era: "V",   year: "1209 & 1216",  order: 17, title: "Franciscans & Dominicans Founded",        detail: "Francis of Assisi (1209) and Dominic de Guzman (1216) found the two great Mendicant Orders to combat heresy and serve the poor." },
+    { id: "t-V-4",   era: "V",   year: "1305–1378",    order: 18, title: "Avignon Papacy",                          detail: "Pope Clement V moves the papacy to Avignon, France; popes live under French influence for 73 years — 'Babylonian Captivity' of the Church." },
+    { id: "t-V-5",   era: "V",   year: "1378–1417",    order: 19, title: "Great Western Schism & Council of Constance", detail: "Two (then three) rival popes; Council of Constance ends the crisis by electing Martin V (1417) and sparking Conciliarism." },
 
-    // Era VI (Reformation, Counter-Reformation & 16th c.)
-    { id: "t-VI-1", era: "VI", year: "1494", order: 28, title: "Treaty of Tordesillas", detail: "Pope Alexander VI (Inter Caetera) divided New World between Spain and Portugal." },
-    { id: "t-VI-2", era: "VI", year: "1517", order: 29, title: "Luther's 95 Theses", detail: "Posted in Wittenberg against abuse of indulgences for St. Peter's Basilica." },
-    { id: "t-VI-3", era: "VI", year: "1521", order: 30, title: "Spaniards Arrive in Philippines", detail: "Following Cortes's Conquest of Mexico (1519)." },
-    { id: "t-VI-4", era: "VI", year: "1527 (May 6)", order: 31, title: "The Sack of Rome", detail: "Major 16th-century crisis listed in reviewer." },
-    { id: "t-VI-5", era: "VI", year: "1531", order: 32, title: "Our Lady of Guadalupe", detail: "Apparition to Juan Diego." },
-    { id: "t-VI-6", era: "VI", year: "1540", order: 33, title: "Society of Jesus (Jesuits) Founded", detail: "Established by St. Ignatius of Loyola; led Reduccion in South America." },
-    { id: "t-VI-7", era: "VI", year: "1582 (Oct)", order: 34, title: "Gregorian Calendar", detail: "Pope Gregory XIII's Inter Gravissimas replaced Julian Calendar (365.2426 days)." },
-    { id: "t-VI-8", era: "VI", year: "1591 (Apr 18)", order: 35, title: "Bulla Cum Sicuti", detail: "Pope Gregory XIV abolished native slavery in the Philippines under pain of excommunication." },
+    // ── Era VI: Reformation & Counter-Reformation ─────────────────────────────
+    { id: "t-VI-1",  era: "VI",  year: "1517",         order: 20, title: "Luther's 95 Theses",                      detail: "Martin Luther posts 95 Theses at Wittenberg against indulgence abuse; the Protestant Reformation begins." },
+    { id: "t-VI-2",  era: "VI",  year: "1521",         order: 21, title: "Diet of Worms — Luther Excommunicated",   detail: "Luther refuses to recant before Holy Roman Emperor Charles V; excommunicated by Pope Leo X; protestantism spreads." },
+    { id: "t-VI-3",  era: "VI",  year: "1534",         order: 22, title: "Act of Supremacy — Church of England",    detail: "Henry VIII declares himself Supreme Head of the Church of England; breaks from Rome over his annulment." },
+    { id: "t-VI-4",  era: "VI",  year: "1540",         order: 23, title: "Jesuits Founded",                         detail: "St. Ignatius of Loyola establishes the Society of Jesus; spearheads Catholic missions and Counter-Reformation education." },
+    { id: "t-VI-5",  era: "VI",  year: "1545–1563",    order: 24, title: "Council of Trent",                        detail: "Catholic Church's definitive Counter-Reformation response: reaffirms doctrines, abolishes abuses, reforms the clergy." },
+    { id: "t-VI-6",  era: "VI",  year: "1591 (Apr 18)", order: 25, title: "Bulla Cum Sicuti — Abolition of Native Slavery", detail: "Pope Gregory XIV's bull abolishes native slavery in the Philippines under pain of excommunication." },
 
-    // Era VII (Modern & Contemporary)
-    { id: "t-VII-1", era: "VII", year: "1789 (Jul 14)", order: 36, title: "Bastille Day / French Revolution", detail: "Civil Constitution of the Clergy, Reign of Terror, rise of Napoleon." },
-    { id: "t-VII-2", era: "VII", year: "1854 (Dec 8)", order: 37, title: "Dogma of Immaculate Conception", detail: "Defined by Pope Pius IX in Papal Bull Ineffabilis Deus." },
-    { id: "t-VII-3", era: "VII", year: "1891", order: 38, title: "Rerum Novarum (Leo XIII)", detail: "Magna Carta of Social Doctrine defending industrial workers' dignity." },
-    { id: "t-VII-4", era: "VII", year: "1914 (Jul 28)", order: 39, title: "Outbreak of World War I", detail: "Assassination of Archduke Francis Ferdinand; Benedict XV declared neutrality." },
-    { id: "t-VII-5", era: "VII", year: "1917 (May 13)", order: 40, title: "Fatima Apparition", detail: "Mary appeared to three children, showing hell, purgatory, and heaven." },
-    { id: "t-VII-6", era: "VII", year: "1929 (Feb 11)", order: 41, title: "Lateran Treaty (Pius XI)", detail: "Vatican became independent of Italy and smallest country in the world." },
-    { id: "t-VII-7", era: "VII", year: "1962 (Oct 11)", order: 42, title: "Second Vatican Council Opens", detail: "Convoked by John XXIII, reconvened by Paul VI; theme: Aggiornamento (16 documents)." },
-    { id: "t-VII-8", era: "VII", year: "1964", order: 43, title: "1054 Excommunications Lifted", detail: "Pope Paul VI and Patriarch Athenagoras I met in Jerusalem." },
-    { id: "t-VII-9", era: "VII", year: "1989 (Nov 9)", order: 44, title: "Fall of the Berlin Wall", detail: "John Paul II influential in the Fall of Communism in Europe." },
-    { id: "t-VII-10", era: "VII", year: "2005 & 2013", order: 45, title: "Benedict XVI & Pope Francis", detail: "Ratzinger elected (2005, later resigned); Francis elected first Latin American & Jesuit pope (2013)." }
+    // ── Era VII: Modern Era ───────────────────────────────────────────────────
+    { id: "t-VII-1", era: "VII", year: "1789",         order: 26, title: "French Revolution — Church Attacked",     detail: "Civil Constitution of the Clergy subordinates the Church to the state; Reign of Terror persecutes clergy; papacy weakened." },
+    { id: "t-VII-2", era: "VII", year: "1854",         order: 27, title: "Dogma of Immaculate Conception",          detail: "Pope Pius IX defines in Ineffabilis Deus that Mary was conceived without original sin." },
+    { id: "t-VII-3", era: "VII", year: "1891",         order: 28, title: "Rerum Novarum — Social Teaching Born",    detail: "Pope Leo XIII's encyclical defends workers' rights and human dignity; becomes the Magna Carta of Catholic Social Doctrine." },
+    { id: "t-VII-4", era: "VII", year: "1917",         order: 29, title: "Fatima Apparitions",                     detail: "Mary appears to three shepherd children in Fatima, Portugal, calling for prayer, penance, and consecration of Russia." },
+    { id: "t-VII-5", era: "VII", year: "1929",         order: 30, title: "Lateran Treaty — Vatican City Founded",   detail: "Pius XI signs treaty with Mussolini; Vatican City becomes the world's smallest sovereign state." },
+    { id: "t-VII-6", era: "VII", year: "1962–1965",    order: 31, title: "Second Vatican Council",                  detail: "John XXIII convokes Vatican II ('Aggiornamento'); Paul VI concludes it; 16 documents reshape the Church's engagement with the modern world." },
+    { id: "t-VII-7", era: "VII", year: "1964",         order: 32, title: "East–West Excommunications Lifted",       detail: "Pope Paul VI and Patriarch Athenagoras I meet in Jerusalem and lift the mutual 1054 excommunications." },
+    { id: "t-VII-8", era: "VII", year: "2013",         order: 33, title: "Pope Francis Elected",                   detail: "Benedict XVI resigns (first since Celestine V, 1294); Francis becomes first Latin American and first Jesuit pope." }
   ],
 
   // ===========================================================================
